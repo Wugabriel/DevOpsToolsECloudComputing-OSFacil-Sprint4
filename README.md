@@ -80,26 +80,7 @@ Nesta sprint, o foco foi a implantação de uma esteira de entrega contínua (CI
 
 ## Arquitetura da Solução
 
-```
-Dev (local)
-    │
-    ▼ git push
-Azure Repos (Os-Facil.API.git)
-    │
-    ▼ trigger automático na main
-Pipeline CI (Self-hosted Agent — DESKTOP-1PV2NAP)
-    ├── mvnw package -DskipTests
-    └── Docker build + push → ACR (osfacilmr560210.azurecr.io)
-    │
-    ▼ sucesso → CD
-Pipeline CD
-    └── AzureWebAppContainer → osfacil-webapp-mr560210
-    │
-    ▼
-Web App (osfacil-webapp-mr560210.azurewebsites.net)
-    └── JDBC → Azure SQL Server (osfacil-sql / OsFacilDb)
-         └── Flyway executa migrations V1–V6 no startup
-```
+![Arquitetura OsFacil Sprint 4](https://github.com/Wugabriel/DevOpsToolsECloudComputing-OSFacil-Sprint4/blob/main/imagens/DevOpsSprint4.png?raw=true)
 
 ---
 
