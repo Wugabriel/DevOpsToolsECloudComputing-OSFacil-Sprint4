@@ -88,12 +88,14 @@ Nesta sprint, o foco foi a implantação de uma esteira de entrega contínua (CI
 
 | Recurso | Nome | Região |
 |---|---|---|
-| Resource Group | OSFacilSprint4 | Brazil South |
-| Container Registry | osfacilmr560210 | Brazil South |
 | SQL Server | osfacil-sql | Brazil South |
-| Banco de Dados | OsFacilDb | Brazil South |
-| App Service Plan | plan-osfacil-mr560210 | East US 2 |
 | Web App | osfacil-webapp-mr560210 | East US 2 |
+| Resource Group | OSFacilSprint4 | Brazil South |
+| Banco de Dados | OsFacilDb | Brazil South |
+| Container Registry | osfacilmr560210 | Brazil South |
+| App Service Plan | plan-osfacil-mr560210 | East US 2 |
+
+![Estrutura do Resource Group OSFacilSprint4](https://github.com/Wugabriel/DevOpsToolsECloudComputing-OSFacil-Sprint4/blob/main/imagens/Estrutura%20do%20grupo%20de%20recurso.png?raw=true)
 
 ---
 
